@@ -12,6 +12,9 @@ theme:
 nav:
   - "首页": index.md
   - "六栋301 · 为岁月留痕（草稿 v1）": blog/6dong301-v1.md
+  - "聊天全录 · 2024": blog/6dong301-transcript-2024.md
+  - "聊天全录 · 2025": blog/6dong301-transcript-2025.md
+  - "聊天全录 · 2026": blog/6dong301-transcript-2026.md
   - "附录 · 结构化记录（svrid）": appendix/svrid-records.md
   - "附录 · 待审图片": appendix/images-staged.md
 
