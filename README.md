@@ -1,6 +1,6 @@
-# wx-blog · 六栋301 · 为岁月留痕
+# wx-blog · 为岁月留痕
 
-从微信群「六栋301」聊天记录恢复材料整理而成的 MkDocs 站点仓库，供 Read the Docs（或任何 MkDocs 环境）构建。
+从微信群聊天记录恢复材料整理而成的 MkDocs 站点仓库，供 Read the Docs（或任何 MkDocs 环境）构建。
 
 **当前状态：草稿 v1，未发布（publish gate 未解除）。**
 
