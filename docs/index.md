@@ -23,7 +23,7 @@
 
 - [草稿 v1 全文](blog/6dong301-v1.md)——原文逐字；仅去除 Jekyll front matter、把日期折入元信息行，并补充一条已核实的整理者注
 - [附录：结构化记录（svrid）](appendix/svrid-records.md)
-- [相册](appendix/album.md)
+
 
 ## 聊天全录（Alpha 导出 · 一对一）
 
@@ -38,4 +38,4 @@
 ## 隐私说明
 
 - 会员证照片存于 `docs/private/`（构建时排除，永不发布；公开需本人同意）。
-- 217 张恢复图片已全部保留归档（2026-12-09），见[相册](appendix/album.md)。
+- 217 张内存恢复图片已于 2026-12-09 全部删除（本地归档备份保留，清单见 reports/wx-blog-photos-archive-20261209.xlsx）；参考图片由操作者手动上传至 docs/assets/photos/。

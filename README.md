@@ -12,8 +12,8 @@
 | docs/index.md | 首页：简介 + 知情同意门槛 + 章节概览 |
 | docs/blog/6dong301-v1.md | 草稿 v1 全文（原文逐字；仅去掉 Jekyll front matter、日期折入元信息行、补一条已核实的整理者注） |
 | docs/appendix/svrid-records.md | 结构化记录附录（时间 / 发送者 / 内容） |
-| docs/appendix/album.md | 相册（全部 217 张保留归档） |
-| docs/assets/photos/ | 相册图片 217 张（全部保留归档；构建内含） |
+
+| docs/assets/photos/ | 参考图片手动上传目录（当前为空，附 README 说明） |
 | docs/private/ | 会员证照片（私密；构建时排除；永不发布） |
 | scripts/publish.mjs | 推送脚本（需本地 scripts/publish.config.json，仓库中不存在该文件） |
 | scripts/publish.config.example.json | 推送配置样例（复制后填写） |
@@ -46,5 +46,5 @@ python -m mkdocs serve
 
 ## 隐私与安全
 
-- `docs/private/`（会员证照片）通过 mkdocs.yml 的 `exclude_docs` 排除，不会出现在构建产物 site/ 中；相册图片 `docs/assets/photos/` 已纳入构建；
+参考图片目录 `docs/assets/photos/` 待操作者手动上传；217 张内存恢复图已于 2026-12-09 删除（归档清单在仓库外 reports xlsx）
 - 在成员同意之前，请保持 GitHub 仓库与 Read the Docs 项目均为私有。
