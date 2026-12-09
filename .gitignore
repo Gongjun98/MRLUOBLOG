@@ -1,0 +1,9 @@
+# MkDocs 本地构建输出（不入库）
+site/
+
+# Python
+__pycache__/
+*.pyc
+
+# 本地发布配置（含远端地址，不入库）
+scripts/publish.config.json

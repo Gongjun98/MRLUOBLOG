@@ -1,0 +1,23 @@
+site_name: "六栋301 · 为岁月留痕"
+site_description: "微信群「六栋301」聊天记录整理（草稿，未发布）"
+# 站点语言经 theme.language: zh 设置（mkdocs 1.6 无顶层 lang 键）
+strict: true
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.top
+
+nav:
+  - "首页": index.md
+  - "六栋301 · 为岁月留痕（草稿 v1）": blog/6dong301-v1.md
+  - "附录 · 结构化记录（svrid）": appendix/svrid-records.md
+  - "附录 · 待审图片": appendix/images-staged.md
+
+# 私密与待审内容不进入构建产物（site/）：
+# - private/        会员证照片，永不发布
+# - assets/staged/  恢复图片，待人工审核，未嵌入任何页面
+exclude_docs: |
+  private/
+  assets/staged/

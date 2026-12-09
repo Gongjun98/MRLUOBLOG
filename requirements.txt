@@ -1,0 +1,3 @@
+# Read the Docs 在服务端安装；本地验证用同一组依赖
+mkdocs>=1.6
+mkdocs-material>=9
