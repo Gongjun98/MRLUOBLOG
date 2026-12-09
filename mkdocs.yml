@@ -16,11 +16,10 @@ nav:
   - "聊天全录 · 2025": blog/6dong301-transcript-2025.md
   - "聊天全录 · 2026": blog/6dong301-transcript-2026.md
   - "附录 · 结构化记录（svrid）": appendix/svrid-records.md
-  - "附录 · 待审图片": appendix/images-staged.md
-  - "附录 · 待审图片墙": appendix/images-gallery.md
+  - "相册": appendix/album.md
 
 # 私密内容不进入构建产物（site/）：
 # - private/  会员证照片，永不发布
-# 注：assets/staged/ 已按用户要求纳入构建，由 docs/appendix/images-gallery.md 待审图片墙引用
+# 注：assets/photos/ 相册图片纳入构建，由 docs/appendix/album.md 引用
 exclude_docs: |
   private/
