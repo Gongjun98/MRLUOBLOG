@@ -1,181 +1,30 @@
-# 附录：结构化记录（svrid）
+# 附录：结构化记录（svrid，带时间戳）
 
-> 来源：恢复材料 svrid_records.jsonl（微信消息表记录，共 6 条）。时间为 createtime（Unix 秒）按 UTC+8 换算；发送者为 displayname（括注原始 wxid）；内容逐字保留（单元格内换行折叠显示、首尾空白已修剪；XML 图片消息全文见本页下方代码块，未作任何改写）。
+> 来源：恢复材料 `xml_records.jsonl`——从微信进程内存页缓存中挖出的结构化 XML 消息记录（`<svrid>` 锚点 + fromusr / chatusr / displayname / createtime / type / content 字段）。本页收录其中**属于「六栋301」成员会话**的 7 条（fromusr = wxid_zuwjzanh8dag22，会话对端即成员「6栋301」）。时间为 createtime（Unix 秒）按 UTC+8 换算；发送者按记录内 displayname 字段原样列出（恢复数据，归属未经人工逐条核实）；文本逐字保留，未作任何改写。
+>
+> 同批另有 1 条记录来自无关群聊（fromusr 为群 id，发送者为第三方），涉及他人聊天内容，为隐私起见不予收录；2026-12-02 重扫会话产出的 6 条 `svrid_records.jsonl` 记录均为无关群聊碎片，同样不收录。
 
-| # | 时间 | 发送者 | 内容 |
-|---|------|--------|------|
-| 1 | 2026-11-30 15:24 | 梁雨婷（raintiliang） | 图片消息（XML，全文见下方记录 1） |
-| 2 | 2026-12-01 11:25 | 2006届0310\|0306班覃泓胨（hongdongdonald） | <br>这真是要命了[笑脸]看来我无论如何也当不成深圳人 |
-| 3 | 2026-12-01 11:54 | 2015届古竞（wxid_f5rioountz7s22） | 图片消息（XML，全文见下方记录 3） |
-| 4 | 2026-12-01 12:16 | 2006届0310\|0306班覃泓胨（hongdongdonald） | 图片消息（XML，全文见下方记录 4） |
-| 5 | 2026-12-01 16:40 | 小张教练（wxid_29dp2jo5je4u22） | 图片消息（XML，全文见下方记录 5） |
-| 6 | 2026-12-02 10:47 | 梁雨婷（raintiliang） | <br>我们已经收到证书，我们是5班，3等奖，一个蓝色的卡片 |
+## 记录一览（按时间排序）
 
-时间跨度：2026-11-30 15:24 ~ 2026-12-02 10:47（UTC+8）。共 6 条，其中图片消息（XML）4 条、文本 2 条。
+| # | 时间（UTC+8） | 发送者 | 消息 |
+|---|---|---|---|
+| 1 | 2024-04-23 12:31 | 罗克仲 | 就是还是有手抖？这个情况，医生评估过吗？ |
+| 2 | 2024-04-23 18:03 | 米奇妈咪 | 老大今年中考 |
+| 3 | 2024-05-22 17:20 | 罗克仲 | 谢谢老师点评[Rose][Rose]（附长文，全文见下） |
+| 4 | 2024-07-16 15:40 | 罗克仲 | ？卖废品的人 |
+| 5 | 2024-07-25 07:37 | 罗克仲 | 逝者安息，老师节哀，往前看，保重身体[玫瑰][玫瑰]（附长文，全文见下） |
+| 6 | 2024-09-30 16:48 | 泰克工业自动化梁雨婷 | 这个是深圳高中的国庆作业。。 |
+| 7 | 2025-09-28 17:11 | （记录无 displayname） | 图片消息（type 3，无文本） |
 
-## XML 消息原文（逐字）
+时间跨度：2024-04-23 12:31 ～ 2025-09-28 17:11（UTC+8）。共 7 条：文本 6 条、图片消息 1 条。
 
-### 记录 1（svrid 2787263838417624243）
+## 长消息全文（逐字）
 
-- 时间：2026-11-30 15:24（UTC+8）
-- 群 fromusr：3611529237@chatroom
-- 发送者：raintiliang（梁雨婷）
-- type：57，enc：utf8
+### 记录 3（svrid 7907056493309688988，2024-05-22 17:20）——谢谢老师点评[Rose][Rose]
 
-```
-<?xml version="1.0"?>
-<msg>
-	<img aeskey="2ab1cad314ae7a3630d86428463b0ddb" encryver="1" cdnthumbaeskey="2ab1cad314ae7a3630d86428463b0ddb" cdnthumburl="305f020100044b304902010002048b8ee7de02032f591902042da90c7902046b0d24b8042435303762653961382d656533622d343462312d626330362d316334373936313033373363020405252a01020100040d004c55cd000000000000000000" cdnthumblength="7070" cdnthumbheight="180" cdnthumbwidth="134" cdnmidheight="0" cdnmidwidth="0" cdnhdheight="0" cdnhdwidth="0" cdnmidimgurl="305f020100044b304902010002048b8ee7de02032f591902042da90c7902046b0d24b8042435303762653961382d656533622d343462312d626330362d316334373936313033373363020405252a01020100040d004c55cd000000000000000000" length="150818" cdnbigimgurl="305f020100044b304902010002048b8ee7de02032f591902042da90c7902046b0d24b8042435303762653961382d656533622d343462312d626330362d316334373936313033373363020405252a01020100040d004c55cd000000000000000000" hdlength="312783" md5="e3086a0202b010988e31adc58933f1a1" hevc_mid_size="150818">
-		<secHashInfoBase64 />
-		<live>
-			<duration>0</duration>
-			<size>0</size>
-			<md5 />
-			<fileid />
-			<hdsize>0</hdsize>
-			<hdmd5 />
-			<hdfileid />
-			<stillimagetimems>0</stillimagetimems>
-		</live>
-	</img>
-	<platform_signature />
-	<imgdatahash />
-	<ImgSourceInfo>
-		<ImgSourceUrl />
-		<BizType>0</BizType>
-	</ImgSourceInfo>
-</msg>
+雨婷同学，下午好！看了两遍你写的文章（昨晚和刚才），很感动。这是指你们做的事。太有意义了！说到文章本身，总的印象是清新流畅，简洁明白，不错哦。鸡蛋中挑骨头，提几点小建议，供参考。首先，几个探访对象的叙述，笔墨过于平均。但恐怕与你们要汇报有关，忽略（少写了）谁都不合适。其次，几个孩子家庭，似乎都不是纯粹性贫困，要么母亲丟下孩子不管，要么吸毒，要么犯罪……但却又是事实，难道能不如实反映么。难为写作者了。第三，捐书落墨过简，是否与活动重点有关呢。我不大清楚，站着说话不腰疼，乱弹琴了。另外，我想说几句题处话。一次，回到我曾教过几年附中的大坡小学（原属苍梧县，现归龙圩区），一位学校领导（忘了是校长还是副校长了）带我们参观藏书不算少的图书室等，我发现书本崭新，书上蒙尘，似乎很少翻阅。有怀疑，但又不方便发问。后来，与一位市区小学老师谈及此事，也感无奈。有书，每年都会拨来，但没有人专门管理，于是图书室基本空置，老师（包刮教语文的）持多一事不如少一事的态度，也不去主动开放或组织阅读。不知你们去赠书那里，情况如何？先扯到这里，打住。不当之处，还望谅解。
 
-```
+### 记录 5（svrid 2245760834631659892，2024-07-25 07:37）——逝者安息，老师节哀，往前看，保重身体[玫瑰][玫瑰]
 
-### 记录 3（svrid 902422722308822975）
-
-- 时间：2026-12-01 11:54（UTC+8）
-- 群 fromusr：20913485647@chatroom
-- 发送者：wxid_f5rioountz7s22（2015届古竞）
-- type：57，enc：utf8
-
-```
-<?xml version="1.0"?>
-<msg>
-	<appmsg>
-		<title>峰哥的意思是自己的日均不够这个数[旺柴]</title>
-		<findernamecard>
-			<lastGMsgID />
-			<content_type>0</content_type>
-			<auth_icon_url />
-			<auth_icon>0</auth_icon>
-			<nickname />
-			<avatar />
-			<auth_job />
-			<ecSource />
-			<username />
-		</findernamecard>
-		<refermsg></refermsg>
-		<patMsg>
-			<records>
-				<recordNum>0</recordNum>
-			</records>
-		</patMsg>
-		<photoaccountnamecard>
-			<biznamecardinfo />
-			<brandHomeUrl />
-			<brandIconUrl />
-			<certinfoext />
-			<certflag>0</certflag>
-			<brandSubscriptConfigUrl />
-			<sex>0</sex>
-			<sign />
-			<regionCode />
-			<percard>0</percard>
-			<username />
-			<city />
-			<imagestatus>0</imagestatus>
-			<province />
-			<fullpy />
-			<scene>0</scene>
-			<certinfo />
-			<alias />
-			<brandFlags>0</brandFlags>
-			<fromnickname />
-			<shortpy />
-			<brandType>0</brandType>
-			<nickname />
-		</photoaccountnamecard>
-		<type>57</type>
-		<appattach />
-	</appmsg>
-	<fromusername>wxid_f5rioountz7s22</fromusername>
-	<scene>0</scene>
-	<appinfo>
-		<version>1</version>
-		<appname></appname>
-	</appinfo>
-	<commenturl></commenturl>
-</msg>
-
-```
-
-### 记录 4（svrid 2262292691533170382）
-
-- 时间：2026-12-01 12:16（UTC+8）
-- 群 fromusr：20913485647@chatroom
-- 发送者：hongdongdonald（2006届0310|0306班覃泓胨）
-- type：49，enc：utf8
-
-```
-<?xml version="1.0"?>
-<msg>
-	<appmsg appid="" sdkver="0">
-		<title>倒不是因为房价，而是“小区跌房价”这个思维模式我就学不会</title>
-		<type>57</type>
-		<appattach>
-			<cdnthumbaeskey />
-			<aeskey></aeskey>
-		</appattach>
-		<refermsg></refermsg>
-	</appmsg>
-	<fromusername>hongdongdonald</fromusername>
-	<scene>0</scene>
-	<appinfo>
-		<version>1</version>
-		<appname />
-	</appinfo>
-	<commenturl />
-</msg>
-
-```
-
-### 记录 5（svrid 4342931435610109978）
-
-- 时间：2026-12-01 16:40（UTC+8）
-- 群 fromusr：18681996846@chatroom
-- 发送者：wxid_29dp2jo5je4u22（小张教练）
-- type：57，enc：utf8
-
-```
-<?xml version="1.0"?>
-<msg>
-	<img aeskey="41dcb616ec117d2c35d02caf99795167" encryver="1" cdnthumbaeskey="41dcb616ec117d2c35d02caf99795167" cdnthumburl="305f020100044b30490201000204a6290b0602032f5aa90204d0ab697102046b0e8802042438656236633134322d623133642d346237622d393266372d363336333032313938373736020405250a02020100040d004c4dfd000000000000000000" cdnthumblength="10284" cdnthumbheight="210" cdnthumbwidth="118" cdnmidheight="0" cdnmidwidth="0" cdnhdheight="0" cdnhdwidth="0" cdnmidimgurl="305f020100044b30490201000204a6290b0602032f5aa90204d0ab697102046b0e8802042438656236633134322d623133642d346237622d393266372d363336333032313938373736020405250a02020100040d004c4dfd000000000000000000" length="53511" md5="91f369fb989d0021dd27e5ca47f10f2e" hevc_mid_size="53511">
-		<secHashInfoBase64>eyJwaGFzaCI6IjM5NzA3MTEwMTE4MDAwODAiLCJwZHFoYXNoIjoiYTkzNzUzMjI2MWE1NzBlNGJiNjRiODI4YjY4Y2ZiNDg3OWI3YzM2OTNiNjk3ODFhODQxZmJlYTVmNGEyNmE0YSJ9</secHashInfoBase64>
-		<live>
-			<duration>0</duration>
-			<size>0</size>
-			<md5 />
-			<fileid />
-			<hdsize>0</hdsize>
-			<hdmd5 />
-			<hdfileid />
-			<stillimagetimems>0</stillimagetimems>
-		</live>
-	</img>
-	<platform_signature />
-	<imgdatahash />
-	<ImgSourceInfo>
-		<ImgSourceUrl />
-		<BizType>0</BizType>
-	</ImgSourceInfo>
-</msg>
-
-```
+这张照片中，除作者（后排左三）外，其余我全都认识。前排左三为上面提及的住广东的黄老师，电大同班同学，印象很深的。
 
